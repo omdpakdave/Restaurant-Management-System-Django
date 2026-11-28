@@ -1,0 +1,192 @@
+{% extends 'header.html' %}
+{% load static %}
+{% block content %}
+
+  <!-- Hero -->
+  <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+
+    <img src="{% static 'images/hero-bg.jpg' %}"
+      class="absolute inset-0 w-full h-full object-cover opacity-30">
+
+    <div class="absolute inset-0 bg-gradient-to-b from-black/80 to-black"></div>
+
+    <div class="relative z-10 text-center px-6">
+
+      <h2 class="text-5xl md:text-7xl font-bold leading-tight">
+        Premium Food <br>
+        <span class="text-yellow-400">Experience</span>
+      </h2>
+
+      <p class="mt-6 text-gray-300 max-w-2xl mx-auto text-lg">
+        Delicious meals crafted with love and premium ingredients.
+        Enjoy luxury dining at affordable prices.
+      </p>
+
+      <button
+        class="mt-8 bg-yellow-400 text-black px-8 py-4 rounded-full text-lg font-semibold hover:scale-105 transition duration-300 shadow-2xl shadow-yellow-500/30">
+        Explore Menu
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Menu Section -->
+  <section class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold">
+          Our <span class="text-yellow-400">Menu</span>
+        </h2>
+
+        <p class="text-gray-400 mt-4">
+          Taste the best dishes made by our expert chefs.
+        </p>
+      </div>
+
+      <!-- Categories -->
+      <div class="flex flex-wrap justify-center gap-4 mb-14">
+
+        <button class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold">
+          All
+        </button>
+
+        <button class="bg-white/10 hover:bg-yellow-400 hover:text-black px-6 py-3 rounded-full transition">
+          Pizza
+        </button>
+
+        <button class="bg-white/10 hover:bg-yellow-400 hover:text-black px-6 py-3 rounded-full transition">
+          Burger
+        </button>
+
+        <button class="bg-white/10 hover:bg-yellow-400 hover:text-black px-6 py-3 rounded-full transition">
+          Pasta
+        </button>
+
+        <button class="bg-white/10 hover:bg-yellow-400 hover:text-black px-6 py-3 rounded-full transition">
+          Fries
+        </button>
+
+      </div>
+
+      <!-- Food Cards -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+        <!-- Card -->
+        <div
+          class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden hover:-translate-y-3 transition duration-500 backdrop-blur-lg">
+
+          <div class="overflow-hidden">
+            <img src="{% static 'images/f1.png' %}"
+              class="w-full h-64 object-contain hover:scale-110 transition duration-500">
+          </div>
+
+          <div class="p-6">
+
+            <div class="flex items-center justify-between">
+
+              <h3 class="text-2xl font-semibold">
+                Delicious Pizza
+              </h3>
+
+              <span class="text-yellow-400 font-bold text-xl">
+                $20
+              </span>
+
+            </div>
+
+            <p class="text-gray-400 mt-4">
+              Crispy crust pizza with premium cheese and fresh toppings.
+            </p>
+
+            <button
+              class="mt-6 w-full bg-yellow-400 text-black py-3 rounded-xl font-semibold hover:bg-yellow-300 transition">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- Card -->
+        <div
+          class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden hover:-translate-y-3 transition duration-500 backdrop-blur-lg">
+
+          <div class="overflow-hidden">
+            <img src="{% static 'images/f2.png' %}"
+              class="w-full h-64 object-contain hover:scale-110 transition duration-500">
+          </div>
+
+          <div class="p-6">
+
+            <div class="flex items-center justify-between">
+
+              <h3 class="text-2xl font-semibold">
+                Tasty Burger
+              </h3>
+
+              <span class="text-yellow-400 font-bold text-xl">
+                $15
+              </span>
+
+            </div>
+
+            <p class="text-gray-400 mt-4">
+              Juicy grilled burger loaded with cheese and crispy veggies.
+            </p>
+
+            <button
+              class="mt-6 w-full bg-yellow-400 text-black py-3 rounded-xl font-semibold hover:bg-yellow-300 transition">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- Card -->
+        <div
+          class="bg-white/5 border border-white/10 rounded-3xl overflow-hidden hover:-translate-y-3 transition duration-500 backdrop-blur-lg">
+
+          <div class="overflow-hidden">
+            <img src="{% static 'images/f4.png' %}"
+              class="w-full h-64 object-contain hover:scale-110 transition duration-500">
+          </div>
+
+          <div class="p-6">
+
+            <div class="flex items-center justify-between">
+
+              <h3 class="text-2xl font-semibold">
+                Creamy Pasta
+              </h3>
+
+              <span class="text-yellow-400 font-bold text-xl">
+                $18
+              </span>
+
+            </div>
+
+            <p class="text-gray-400 mt-4">
+              Rich creamy pasta made with Italian herbs and sauces.
+            </p>
+
+            <button
+              class="mt-6 w-full bg-yellow-400 text-black py-3 rounded-xl font-semibold hover:bg-yellow-300 transition">
+              Add To Cart
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+ 
+{% endblock %}

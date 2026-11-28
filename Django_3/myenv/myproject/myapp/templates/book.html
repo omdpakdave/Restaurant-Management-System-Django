@@ -1,0 +1,239 @@
+{% extends 'header.html' %}
+{% load static %}
+{% block content %}
+  <!-- ================= HERO SECTION ================= -->
+
+  <section class="relative h-[60vh] flex items-center justify-center overflow-hidden">
+
+    <!-- Background -->
+
+    <img src="{% static 'images/hero-bg.jpg' %}"
+      class="absolute inset-0 w-full h-full object-cover"
+      alt="">
+
+    <!-- Overlay -->
+
+    <div class="absolute inset-0 bg-black/75"></div>
+
+    <!-- Content -->
+
+    <div class="relative z-10 text-center px-6">
+
+      <h1 class="text-5xl md:text-7xl font-extrabold">
+
+        Book Your
+        <span class="text-primary">
+          Table
+        </span>
+
+      </h1>
+
+      <p class="text-gray-300 mt-6 text-lg max-w-2xl mx-auto">
+
+        Reserve your premium dining experience today.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= BOOKING SECTION ================= -->
+
+  <section class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+        <!-- LEFT SIDE -->
+
+        <div>
+
+          <span
+            class="bg-primary/20 text-primary px-5 py-2 rounded-full text-sm font-semibold border border-primary/30">
+
+            Reservation
+
+          </span>
+
+          <h2 class="text-5xl md:text-6xl font-extrabold mt-8 leading-tight">
+
+            Book A
+            <span class="text-primary block">
+              Premium Table
+            </span>
+
+          </h2>
+
+          <p class="text-gray-400 text-lg leading-relaxed mt-8">
+
+            Enjoy luxury dining with delicious food, premium atmosphere and unforgettable experience.
+
+          </p>
+
+          <!-- FORM -->
+
+          <form class="space-y-6 mt-12">
+
+            <!-- Input -->
+
+            <input type="text"
+              placeholder="Your Name"
+              class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary transition duration-300">
+
+            <input type="email"
+              placeholder="Your Email"
+              class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary transition duration-300">
+
+            <input type="text"
+              placeholder="Phone Number"
+              class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary transition duration-300">
+
+            <!-- Select -->
+
+            <select
+              class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary transition duration-300">
+
+              <option>
+                Select Persons
+              </option>
+
+              <option>
+                2 Persons
+              </option>
+
+              <option>
+                3 Persons
+              </option>
+
+              <option>
+                4 Persons
+              </option>
+
+              <option>
+                5 Persons
+              </option>
+
+            </select>
+
+            <!-- Date -->
+
+            <input type="date"
+              class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary transition duration-300">
+
+            <!-- Button -->
+
+            <button
+              class="w-full bg-primary hover:bg-orange-600 py-5 rounded-2xl font-bold text-lg shadow-2xl transition duration-300">
+
+              Book Now
+
+            </button>
+
+          </form>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div>
+
+          <div
+            class="bg-card border border-white/5 rounded-3xl overflow-hidden shadow-2xl">
+
+            <!-- Map -->
+
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14686.311764293926!2d72.5714!3d23.0225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e84f4c7f1b6b7%3A0x9f0b7ef8a9c2c8e6!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1715930000000!5m2!1sen!2sin"
+              width="100%"
+              height="600"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy">
+            </iframe>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FEATURES SECTION ================= -->
+
+  <section class="py-20 px-6 bg-[#151515]">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Card -->
+
+        <div
+          class="bg-card rounded-3xl p-10 border border-white/5 hover:scale-105 transition duration-300">
+
+          <div class="text-5xl">
+            🍽️
+          </div>
+
+          <h3 class="text-3xl font-bold mt-6">
+            Premium Dining
+          </h3>
+
+          <p class="text-gray-400 mt-4 leading-relaxed">
+            Enjoy luxury dining experience with elegant atmosphere.
+          </p>
+
+        </div>
+
+        <!-- Card -->
+
+        <div
+          class="bg-card rounded-3xl p-10 border border-white/5 hover:scale-105 transition duration-300">
+
+          <div class="text-5xl">
+            👨‍🍳
+          </div>
+
+          <h3 class="text-3xl font-bold mt-6">
+            Expert Chefs
+          </h3>
+
+          <p class="text-gray-400 mt-4 leading-relaxed">
+            Delicious food prepared by experienced chefs.
+          </p>
+
+        </div>
+
+        <!-- Card -->
+
+        <div
+          class="bg-card rounded-3xl p-10 border border-white/5 hover:scale-105 transition duration-300">
+
+          <div class="text-5xl">
+            ⭐
+          </div>
+
+          <h3 class="text-3xl font-bold mt-6">
+            Luxury Experience
+          </h3>
+
+          <p class="text-gray-400 mt-4 leading-relaxed">
+            Modern interior and premium customer service.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+{% endblock %}

@@ -1,0 +1,370 @@
+{% extends 'header.html' %}
+{% load static %}
+{% block content %}
+
+  <!-- ================= HERO SECTION ================= -->
+
+  <section class="relative min-h-screen flex items-center">
+
+    <!-- Background -->
+    <img src="{% static 'images/hero-bg.jpg' %}" class="absolute inset-0 w-full h-full object-cover" alt="">
+
+    <div class="absolute inset-0 bg-black/75"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 py-32">
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+        <!-- Left Content -->
+        <div>
+
+          <span
+            class="bg-primary/20 text-primary px-5 py-2 rounded-full text-sm font-semibold border border-primary/30">
+            Premium Restaurant
+          </span>
+
+          <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mt-8">
+            Taste The Best
+            <span class="text-primary block">
+              Delicious Food
+            </span>
+          </h1>
+
+          <p class="text-gray-300 text-lg mt-6 leading-relaxed max-w-xl">
+            Experience luxury dining with premium quality burgers, pizzas, fries and delicious meals made with love.
+          </p>
+
+          <div class="flex flex-wrap gap-5 mt-10">
+
+            <button
+              class="bg-primary hover:bg-orange-600 px-8 py-4 rounded-full font-semibold shadow-2xl transition duration-300">
+              Order Now
+            </button>
+
+            <button
+              class="border border-white/20 hover:bg-white hover:text-black px-8 py-4 rounded-full transition duration-300">
+              Explore Menu
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- Right Image -->
+        <div class="flex justify-center">
+
+          <img src="{% static 'images/f1.png' %}"
+            class="w-[500px] drop-shadow-[0_20px_60px_rgba(255,115,0,0.5)] animate-bounce"
+            alt="myapp/static/{% static 'images/hero-bg.jpg' %}">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SPECIAL OFFERS ================= -->
+
+  <section class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid md:grid-cols-2 gap-10">
+
+        <!-- Offer Card -->
+        <div
+          class="bg-card rounded-3xl p-8 flex items-center gap-6 border border-white/5 hover:scale-105 transition duration-300 shadow-2xl">
+
+          <img src="{% static 'images/o1.jpg' %}"
+            class="w-40 h-40 object-cover rounded-full border-4 border-primary"
+            alt="">
+
+          <div>
+            <h3 class="text-3xl font-bold">
+              Tasty Thursdays
+            </h3>
+
+            <p class="text-primary text-4xl font-extrabold mt-3">
+              20% OFF
+            </p>
+
+            <button
+              class="mt-6 bg-primary hover:bg-orange-600 px-6 py-3 rounded-full font-semibold transition">
+              Order Now
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Offer Card -->
+        <div
+          class="bg-card rounded-3xl p-8 flex items-center gap-6 border border-white/5 hover:scale-105 transition duration-300 shadow-2xl">
+
+          <img src="{% static 'images/o2.jpg' %}"
+            class="w-40 h-40 object-cover rounded-full border-4 border-primary"
+            alt="">
+
+          <div>
+            <h3 class="text-3xl font-bold">
+              Pizza Days
+            </h3>
+
+            <p class="text-primary text-4xl font-extrabold mt-3">
+              15% OFF
+            </p>
+
+            <button
+              class="mt-6 bg-primary hover:bg-orange-600 px-6 py-3 rounded-full font-semibold transition">
+              Order Now
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= MENU SECTION ================= -->
+
+  <section class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center">
+
+        <h2 class="text-5xl font-extrabold">
+          Our Menu
+        </h2>
+
+        <p class="text-gray-400 mt-5 text-lg">
+          Choose your favorite delicious meal
+        </p>
+
+      </div>
+
+      <!-- Menu Grid -->
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10 mt-20">
+
+        <!-- Card -->
+
+        <div
+          class="bg-card rounded-3xl overflow-hidden border border-white/5 hover:scale-105 transition duration-300 shadow-2xl">
+
+          <div class="p-8">
+
+            <img src="{% static 'images/f1.png' %}"
+              class="w-52 mx-auto hover:rotate-6 transition duration-300"
+              alt="">
+
+            <div class="mt-8">
+
+              <h3 class="text-3xl font-bold">
+                Delicious Pizza
+              </h3>
+
+              <p class="text-gray-400 mt-4">
+                Premium cheese pizza with crispy crust and fresh ingredients.
+              </p>
+
+              <div class="flex items-center justify-between mt-8">
+
+                <span class="text-primary text-3xl font-bold">
+                  $20
+                </span>
+
+                <button
+                  class="bg-primary hover:bg-orange-600 p-4 rounded-full text-xl transition">
+                  🛒
+                </button>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Card -->
+
+        <div
+          class="bg-card rounded-3xl overflow-hidden border border-white/5 hover:scale-105 transition duration-300 shadow-2xl">
+
+          <div class="p-8">
+
+            <img src="{% static 'images/f2.png' %}"
+              class="w-52 mx-auto hover:rotate-6 transition duration-300"
+              alt="">
+
+            <div class="mt-8">
+
+              <h3 class="text-3xl font-bold">
+                Tasty Burger
+              </h3>
+
+              <p class="text-gray-400 mt-4">
+                Juicy beef burger with fresh veggies and premium cheese.
+              </p>
+
+              <div class="flex items-center justify-between mt-8">
+
+                <span class="text-primary text-3xl font-bold">
+                  $15
+                </span>
+
+                <button
+                  class="bg-primary hover:bg-orange-600 p-4 rounded-full text-xl transition">
+                  🛒
+                </button>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Card -->
+
+        <div
+          class="bg-card rounded-3xl overflow-hidden border border-white/5 hover:scale-105 transition duration-300 shadow-2xl">
+
+          <div class="p-8">
+
+            <img src="{% static 'images/f5.png' %}"
+              class="w-52 mx-auto hover:rotate-6 transition duration-300"
+              alt="">
+
+            <div class="mt-8">
+
+              <h3 class="text-3xl font-bold">
+                French Fries
+              </h3>
+
+              <p class="text-gray-400 mt-4">
+                Crispy golden fries with premium seasoning and sauces.
+              </p>
+
+              <div class="flex items-center justify-between mt-8">
+
+                <span class="text-primary text-3xl font-bold">
+                  $10
+                </span>
+
+                <button
+                  class="bg-primary hover:bg-orange-600 p-4 rounded-full text-xl transition">
+                  🛒
+                </button>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+
+  <section class="py-24 px-6 bg-[#151515]">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+        <div class="flex justify-center">
+
+          <img src="{% static 'images/about-img.png' %}"
+            class="w-[450px] drop-shadow-[0_20px_60px_rgba(255,115,0,0.3)]"
+            alt="">
+
+        </div>
+
+        <div>
+
+          <span class="text-primary font-semibold text-lg">
+            About Us
+          </span>
+
+          <h2 class="text-5xl font-extrabold mt-4">
+            We Are Feane
+          </h2>
+
+          <p class="text-gray-400 text-lg leading-relaxed mt-8">
+            We provide premium quality fast food with modern taste and luxury atmosphere.
+            Our chefs use fresh ingredients to create unforgettable dining experiences.
+          </p>
+
+          <button
+            class="mt-10 bg-primary hover:bg-orange-600 px-8 py-4 rounded-full font-semibold transition">
+            Read More
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+
+  <section class="py-24 px-6">
+
+    <div class="max-w-4xl mx-auto">
+
+      <div class="text-center">
+
+        <h2 class="text-5xl font-extrabold">
+          Book A Table
+        </h2>
+
+        <p class="text-gray-400 mt-5">
+          Reserve your table now
+        </p>
+
+      </div>
+
+      <form class="mt-16 space-y-6">
+
+        <input type="text"
+          placeholder="Your Name"
+          class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary">
+
+        <input type="email"
+          placeholder="Your Email"
+          class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary">
+
+        <input type="text"
+          placeholder="Phone Number"
+          class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary">
+
+        <input type="date"
+          class="w-full bg-card border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-primary">
+
+        <button
+          class="w-full bg-primary hover:bg-orange-600 py-5 rounded-2xl font-bold text-lg transition">
+          Book Now
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+{% endblock %}

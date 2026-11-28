@@ -1,0 +1,135 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Feane Premium</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#f97316",
+            dark: "#0f0f0f",
+            card: "#1a1a1a"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-dark text-white overflow-x-hidden">
+
+  <!-- ================= NAVBAR ================= -->
+
+  <header class="fixed top-0 left-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5">
+
+      <div
+        class="flex items-center justify-between bg-white/10 backdrop-blur-xl border border-white/10 rounded-2xl px-6 py-4 shadow-2xl">
+
+        <a href="#" class="text-3xl font-bold text-primary">
+          Feane
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 font-medium">
+          <a href="{% url 'index' %}" class="hover:text-primary transition duration-300">Home</a>
+          <a href="{% url 'menu' %}" class="hover:text-primary transition duration-300">Menu</a>
+          <a href="{% url 'about' %}" class="hover:text-primary transition duration-300">About</a>
+          <a href="{% url 'contact' %}" class="hover:text-primary transition duration-300">Contact</a>
+          {% if request.session.email %}
+          <a href="{% url 'logout' %}" class="hover:text-primary transition duration-300">logout</a>
+          {% else %}
+          <a href="{% url 'signup' %}" class="hover:text-primary transition duration-300">signup</a>
+          <a href="{% url 'login' %}" class="hover:text-primary transition duration-300">login</a>
+          {% endif %}
+        </nav>
+
+        <button
+          class="bg-primary hover:bg-orange-600 px-6 py-3 rounded-full font-semibold shadow-xl transition duration-300">
+          Order Online
+        </button>
+
+      </div>
+
+    </div>
+  </header>
+
+
+{% block content %}
+
+{% endblock %}
+
+
+
+<!----footer  -->
+  <footer class="border-t border-white/10 py-10">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid md:grid-cols-3 gap-10">
+
+        <div>
+          <h3 class="text-2xl font-bold text-yellow-400">
+            Feane
+          </h3>
+
+          <p class="text-gray-400 mt-4">
+            Premium restaurant experience with delicious meals and luxury ambiance.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-semibold mb-4">
+            Contact
+          </h4>
+
+          <div class="space-y-2 text-gray-400">
+            <p>Ahmedabad, Gujarat</p>
+            <p>+91 9876543210</p>
+            <p>feane@gmail.com</p>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-semibold mb-4">
+            Opening Hours
+          </h4>
+
+          <div class="space-y-2 text-gray-400">
+            <p>Everyday</p>
+            <p>10:00 AM - 10:00 PM</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/10 mt-10 pt-6 text-center text-gray-500">
+        © 2026 Feane. All Rights Reserved.
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

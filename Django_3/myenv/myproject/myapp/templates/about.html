@@ -1,0 +1,224 @@
+{% extends 'header.html' %}
+{% load static %}
+{% block content %}
+
+  <!-- ================= HERO SECTION ================= -->
+
+  <section class="relative h-[60vh] flex items-center justify-center overflow-hidden">
+
+    <!-- Background -->
+
+    <img src="{% static 'images/hero-bg.jpg' %}"
+      class="absolute inset-0 w-full h-full object-cover"
+      alt="">
+
+    <!-- Overlay -->
+
+    <div class="absolute inset-0 bg-black/70"></div>
+
+    <!-- Content -->
+
+    <div class="relative z-10 text-center px-6">
+
+      <h1 class="text-5xl md:text-7xl font-extrabold">
+        About
+        <span class="text-primary">
+          Feane
+        </span>
+      </h1>
+
+      <p class="text-gray-300 mt-6 text-lg max-w-2xl mx-auto">
+        Premium restaurant experience with modern luxury dining and delicious fast food.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+
+  <section class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+        <!-- Left Image -->
+
+        <div class="flex justify-center">
+
+          <div class="relative">
+
+            <div
+              class="absolute inset-0 bg-primary blur-[120px] opacity-20 rounded-full">
+            </div>
+
+            <img src="{% static 'images/about-img.png' %}"
+              class="relative z-10 w-[450px] drop-shadow-[0_20px_60px_rgba(255,115,0,0.4)]"
+              alt="">
+
+          </div>
+
+        </div>
+
+        <!-- Right Content -->
+
+        <div>
+
+          <span
+            class="bg-primary/20 text-primary px-5 py-2 rounded-full text-sm font-semibold border border-primary/30">
+
+            About Us
+
+          </span>
+
+          <h2 class="text-5xl md:text-6xl font-extrabold mt-8 leading-tight">
+
+            We Create
+            <span class="text-primary block">
+              Delicious Memories
+            </span>
+
+          </h2>
+
+          <p class="text-gray-400 text-lg leading-relaxed mt-8">
+
+            Welcome to Feane — where taste meets luxury.
+            We serve premium burgers, pizzas, fries and fast food prepared
+            with fresh ingredients and modern cooking techniques.
+
+          </p>
+
+          <p class="text-gray-400 text-lg leading-relaxed mt-6">
+
+            Our restaurant is designed to deliver a premium dining experience
+            with elegant atmosphere, quality service and unforgettable taste.
+
+          </p>
+
+          <!-- Features -->
+
+          <div class="grid sm:grid-cols-2 gap-6 mt-10">
+
+            <div
+              class="bg-card border border-white/5 rounded-2xl p-6 hover:scale-105 transition duration-300">
+
+              <div class="text-4xl">
+                🍔
+              </div>
+
+              <h3 class="text-2xl font-bold mt-4">
+                Premium Food
+              </h3>
+
+              <p class="text-gray-400 mt-3">
+                Fresh ingredients with premium quality recipes.
+              </p>
+
+            </div>
+
+            <div
+              class="bg-card border border-white/5 rounded-2xl p-6 hover:scale-105 transition duration-300">
+
+              <div class="text-4xl">
+                ⭐
+              </div>
+
+              <h3 class="text-2xl font-bold mt-4">
+                Luxury Experience
+              </h3>
+
+              <p class="text-gray-400 mt-3">
+                Elegant interior and modern premium atmosphere.
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- Button -->
+
+          <button
+            class="mt-12 bg-primary hover:bg-orange-600 px-10 py-4 rounded-full text-lg font-semibold shadow-2xl transition duration-300">
+
+            Explore Menu
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= STATS SECTION ================= -->
+
+  <section class="py-20 px-6 bg-[#151515]">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+
+        <div
+          class="bg-card rounded-3xl p-10 border border-white/5 hover:scale-105 transition duration-300">
+
+          <h2 class="text-5xl font-extrabold text-primary">
+            10+
+          </h2>
+
+          <p class="text-gray-400 mt-4 text-lg">
+            Years Experience
+          </p>
+
+        </div>
+
+        <div
+          class="bg-card rounded-3xl p-10 border border-white/5 hover:scale-105 transition duration-300">
+
+          <h2 class="text-5xl font-extrabold text-primary">
+            25K+
+          </h2>
+
+          <p class="text-gray-400 mt-4 text-lg">
+            Happy Customers
+          </p>
+
+        </div>
+
+        <div
+          class="bg-card rounded-3xl p-10 border border-white/5 hover:scale-105 transition duration-300">
+
+          <h2 class="text-5xl font-extrabold text-primary">
+            50+
+          </h2>
+
+          <p class="text-gray-400 mt-4 text-lg">
+            Food Items
+          </p>
+
+        </div>
+
+        <div
+          class="bg-card rounded-3xl p-10 border border-white/5 hover:scale-105 transition duration-300">
+
+          <h2 class="text-5xl font-extrabold text-primary">
+            4.9★
+          </h2>
+
+          <p class="text-gray-400 mt-4 text-lg">
+            Customer Rating
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+{% endblock %}
